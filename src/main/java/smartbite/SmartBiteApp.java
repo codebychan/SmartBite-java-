@@ -5,6 +5,7 @@ import javax.swing.border.EmptyBorder;
 import java.awt.*;
 import java.util.List;
 
+
 public class SmartBiteApp extends JFrame {
 
     // ---- Theme colours ----

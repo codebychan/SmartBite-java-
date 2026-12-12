@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+target/
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
